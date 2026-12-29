@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта поставок: вариант дизайна КМ Инженерные Системы</title>
+<link rel="icon" href="../../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<canvas id="gl" aria-hidden="true"></canvas><div id="names" aria-hidden="true"></div>
+<header class="top"><a class="brand" href="#main"><img src="../../logo.svg" width="66" height="48" alt="КМ Инженерные Системы"></a><a href="#docs">Документы</a><a href="#ask">Заявка</a><a href="#cont">Контакты</a><a class="tel" href="tel:+78123330099">+7 (812) 333-00-99</a></header>
+<main id="main">
+  <section class="s hero" data-at="all"><div><h1>Привозим технику туда, где работает заказчик</h1><p>Компьютеры, серверы, моноблоки и печатная техника из Петербурга по 44-ФЗ и 223-ФЗ.</p><nav class="go" aria-label="Города на карте"><button data-go="spb">Петербург</button><button data-go="msk">Подмосковье</button><button data-go="arh">Архангельск</button><button data-go="bank">34 отделения банка</button></nav></div></section>
+  <section class="s" data-at="spb"><div><h2>Петербург</h2><p>По городу и пригородам доставляем бесплатно, монтируем и настраиваем на месте.</p><dl><dt>МЧС России, университет ГПС</dt><dd>9 учебных центров с компьютерной и мультимедийной техникой</dd><dt>Петроэлектросбыт</dt><dd>150 км кабельных трасс и более 1000 портов</dd></dl></div></section>
+  <section class="s" data-at="msk"><div><h2>Подмосковье</h2><p>Ново-Иерусалимский монастырь: электрооборудование, видеонаблюдение, связь и диспетчеризация в палатах XVII века.</p></div></section>
+  <section class="s" data-at="arh"><div><h2>Архангельск</h2><p>11 системных блоков для ГБУЗ АО «АКПТД» по контракту 23/023/ЭА.</p><a href="../../docs.html?q=23/023">Паспорта и серийные номера</a></div></section>
+  <section class="s" data-at="bank"><div><h2>34 отделения банка</h2><p>Для банка «Советский» за 2 месяца подключили 1676 портов в головном офисе, спроектировали и смонтировали сети в отделениях.</p></div></section>
+  <div class="deck">
+    <section class="ask" id="ask"><div><h2>Что привезти вам</h2><p>В другие регионы отправляем транспортной компанией.</p></div><div data-fill="request"></div></section>
+    <section class="kit"><h2>Что в грузе</h2><ul><li><div data-mini="pc"></div><h3>Компьютеры UNIVERSAL</h3></li><li><div data-mini="mono"></div><h3>Моноблоки</h3></li><li><div data-mini="srv"></div><h3>Серверы и хранение</h3></li><li><div data-mini="mfp"></div><h3>МФУ и принтеры</h3></li></ul></section>
+    <section class="docs" id="docs"><h2>Документы едут вместе с техникой</h2><div data-fill="docs"></div></section>
+    <section class="proj"><h2>Заказчики</h2><ul data-fill="projects"></ul></section>
+    <footer id="cont" data-fill="contacts"></footer>
+  </div>
+</main>
+<canvas id="mini" aria-hidden="true"></canvas>
+<script src="app.js"></script></body></html>

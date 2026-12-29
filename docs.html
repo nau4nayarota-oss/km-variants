@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Документы и драйверы по контрактам: КМ Инженерные Системы</title>
+<meta name="description" content="Паспорта, драйверы, сертификаты соответствия и выписки из реестра на технику UNIVERSAL. Поиск по серийному номеру и номеру контракта.">
+<meta name="theme-color" content="#00529C">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html" aria-label="КМ Инженерные Системы, на главную">
+      <img src="logo.svg" alt="" width="66" height="48">
+      <span>КМ Инженерные Системы</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="index.html#tehnika">Техника</a>
+      <a href="index.html#zakupki">Госзакупки</a>
+      <a href="docs.html" aria-current="page">Документы</a>
+      <a href="index.html#proekty">Проекты</a>
+      <a href="index.html#kontakty">Контакты</a>
+    </nav>
+    <a class="tel" href="tel:+78123330099">+7 (812) 333-00-99</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="find">
+    <div class="wrap">
+      <h1>Документы и драйверы</h1>
+      <form id="find" role="search">
+        <label for="q">Серийный номер или номер контракта</label>
+        <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Например, 31209-02-004">
+      </form>
+      <p>Серийный номер указан на наклейке корпуса и в паспорте изделия.</p>
+    </div>
+    <svg viewBox="0 0 1480 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 150L1480 0V150z"/></svg>
+  </section>
+
+  <section class="sec first" id="kontrakty">
+    <div class="wrap">
+      <h2>Контракты</h2>
+      <p class="found" id="found" role="status"></p>
+      <div id="contracts"></div>
+    </div>
+  </section>
+
+  <section class="sec tint" id="servery">
+    <div class="wrap">
+      <h2>Серверы и общие драйверы</h2>
+      <div class="srvs" id="servers"></div>
+      <div class="common">
+        <h3>Драйверы для системных блоков и моноблоков</h3>
+        <div class="files" id="common"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="sertifikaty">
+    <div class="wrap">
+      <h2>Сертификаты</h2>
+      <div class="certs" id="certs"></div>
+      <details class="arch"><summary>Сертификаты с истёкшим сроком</summary><div class="certs" id="certs-old"></div></details>
+    </div>
+  </section>
+
+  <section class="ask help">
+    <div class="wrap help-in">
+      <h2>Не нашли свой контракт?</h2>
+      <div>
+        <p>Напишите в гарантийный отдел: укажите серийный номер и номер контракта, пришлём паспорт, сертификат и драйверы.</p>
+        <p class="big"><a href="mailto:warranty@kmnw.ru">warranty@kmnw.ru</a><br><a href="tel:+78123330099,256">+7 (812) 333-00-99, доб. 256</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>ООО «КМ Инженерные Системы»<br>ИНН 7839075842<br>ОГРН 1167847480635</p>
+    <p>Сайт носит информационный характер и не является публичной офертой, определяемой статьёй 437 (2) Гражданского кодекса РФ.</p>
+  </div>
+</footer>
+<script src="docs-data.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>
