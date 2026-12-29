@@ -58,3 +58,14 @@ footer{background:var(--ink);color:#fff;padding:5rem clamp(1.25rem,3vw,2.5rem);d
 .cards section .up{--n:3}
 .tech li h3{transition:scale .5s cubic-bezier(.2,1.8,.4,1);transform-origin:0 100%}.tech li:hover h3{scale:1.08}
 .rq-n button,.top>a{transition:scale .35s cubic-bezier(.2,2,.4,1),background-color .25s}.rq-n button:hover,.top>a:not(.brand):hover{scale:1.08}.rq-n button:active{scale:.85}
+
+:root{--rad:99px;--chip:#ffffff2b}.proj{--chip:#e8eef4}.ask{--chip-on:var(--amber);--chip-ink:var(--ink);--field-ink:var(--ink)}
+.rq,.law,.note,.rq-t{font-size:1.2rem}
+.belts{position:relative;height:clamp(17rem,27vw,25rem);background:linear-gradient(#fff 50%,var(--blue) 50%);overflow:clip}
+.belt{position:absolute;left:-5%;width:110%;top:50%;padding:1.1rem 0;overflow:clip}
+.belt>div{display:flex;align-items:center;gap:2rem;width:max-content;padding-right:2rem;will-change:transform}
+.belt>div>*{flex:none}.belt span{font:900 clamp(2.6rem,5vw,4.8rem)/1 "Sofia XC",sans-serif;white-space:nowrap}
+.b1{background:var(--ink);color:#fff;transform:translateY(-50%) rotate(-3.5deg)}.b1 img{width:4.4rem;height:auto}
+.b2{background:var(--amber);transform:translateY(-50%) rotate(4deg)}.b2 i{width:1.3rem;height:1.3rem;background:var(--blue);rotate:45deg}
+.proj .figs{columns:auto;margin-top:2.5rem}.figs li{margin:0!important}.figs b{font:900 clamp(5rem,10vw,10rem)/.9 "Sofia XC",sans-serif;color:var(--blue);letter-spacing:-.02em}
+.figs i,.figs u{line-height:1}.figs p{margin-top:.4rem}

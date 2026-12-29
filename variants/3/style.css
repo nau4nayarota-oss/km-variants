@@ -48,3 +48,9 @@ footer{min-height:100vh;padding:0 var(--pad) 4rem;display:grid;grid-template-col
 .motion .w>span{opacity:0;filter:blur(14px)}
 .ready .in .w>span{opacity:1;filter:none}
 .proj li{transition:opacity .4s}.proj ul:hover li.in:not(:hover){opacity:.45;transition:opacity .4s}
+
+:root{--rad:3rem;--chip:#ffffff24;--chip-on:var(--amber);--chip-ink:#00305e;--field:#ffffff24}
+main .law,main .chips{pointer-events:auto}
+.say{min-height:260vh;align-items:flex-start;padding-top:0}
+.say p{position:sticky;top:17vh;font:500 clamp(1.5rem,3.7vw,3.6rem)/1.28 Unbounded,sans-serif;letter-spacing:-.03em;max-width:19em}
+.rq,.law,.note,.rq-t{font-size:1.1rem}.rq{padding:.3rem 0}.ask .rq-t{margin-top:1.75rem}
