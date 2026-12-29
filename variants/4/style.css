@@ -18,10 +18,10 @@ h1,h2{font-family:Dela,sans-serif;font-weight:400;letter-spacing:-.02em;line-hei
 .count{position:absolute;right:var(--pad);bottom:3rem;display:flex;align-items:center;gap:.5rem}
 .count button{width:4.2rem;height:4.2rem;border:0;border-radius:1.3rem;background:#fff;color:var(--navy);font:400 2rem/1 Dela,sans-serif;transition:transform .15s}
 .count button:active{transform:scale(.88)}
-.count output{font:400 3.4rem/1 Dela,sans-serif;min-width:2.3em;text-align:center}
+.count output{font:400 3.4rem/1 Dela,sans-serif;min-width:2.3em;text-align:center;display:grid;overflow:clip}.count output>span{grid-area:1/1}
 .dots{position:absolute;left:50%;bottom:3.4rem;transform:translateX(-50%);display:flex;gap:1.4rem}
-.dots button{border:0;background:none;padding:.4rem 0;font-weight:600;border-bottom:3px solid transparent}
-.dots .on{border-color:currentColor}
+.dots button{border:0;background:linear-gradient(currentColor,currentColor) 0 100%/0 3px no-repeat;padding:.4rem 0;font-weight:600;transition:background-size .6s cubic-bezier(.16,1,.3,1)}
+.dots .on,.dots button:hover{background-size:100% 3px}
 main>section{padding:clamp(4.5rem,9vw,8.5rem) var(--pad)}
 main>section h2{font-size:clamp(2.3rem,5.4vw,5.2rem)}
 .ask{background:#fbb034;display:grid;grid-template-columns:1.2fr 1fr;gap:3rem}
@@ -40,3 +40,11 @@ footer{background:#00529c;color:#fff;padding:5rem var(--pad);display:grid;grid-t
 @media(min-width:62.01rem){.slides section{width:min(25rem,26vw)}.dots{left:52%}}
 @media(max-width:62rem){.dots{display:none}.proj ul{grid-template-columns:1fr 1fr}.ask,.docs,footer{grid-template-columns:1fr}}
 @media(max-width:46rem){.tel{display:none}.slides section{bottom:8.5rem;width:auto;right:var(--pad)}.count{left:var(--pad);right:auto;bottom:2.2rem}.proj ul{grid-template-columns:1fr}}
+
+/* Движение: буквы шлёпаются и сплющиваются, как желе */
+:root{--from:translateY(120%) scale(1.5,.4);--time:.9s;--curve:cubic-bezier(.2,1.6,.35,1);--step:20ms}
+.w>span{transform-origin:50% 100%}
+.slides section .up{--n:3}
+.count button{transition:scale .35s cubic-bezier(.2,2,.4,1)}.count button:hover{scale:1.1}
+.rq-n button{transition:scale .35s cubic-bezier(.2,2,.4,1)}.rq-n button:hover{scale:1.12}.rq-n button:active{scale:.85}
+.proj li{transition:translate .5s cubic-bezier(.2,1.6,.4,1)}.ready .proj li.in:hover{translate:0 -.5rem;transition:translate .5s cubic-bezier(.2,1.6,.4,1)}

@@ -41,3 +41,10 @@ footer{min-height:100vh;padding:0 var(--pad) 4rem;display:grid;grid-template-col
  .s.l,.s.r{align-items:flex-end;padding-bottom:30vh}.r>div{width:auto}
  .docs,footer{grid-template-columns:1fr}.docs{align-content:center}footer{align-content:end;gap:1.25rem}
 }
+
+/* Движение: буквы проявляются из расфокуса, как собираются точки */
+:root{--from:translateY(.35em) scale(1.25);--time:1.1s;--curve:cubic-bezier(.2,.8,.2,1);--step:24ms}
+.w{overflow:visible}
+.motion .w>span{opacity:0;filter:blur(14px)}
+.ready .in .w>span{opacity:1;filter:none}
+.proj li{transition:opacity .4s}.proj ul:hover li.in:not(:hover){opacity:.45;transition:opacity .4s}
